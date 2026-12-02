@@ -1,0 +1,1 @@
+![make.fun](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg) ![Rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/satriax30-commits/makefun-tiny-spreadsheet/rank.svg) ![Reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/satriax30-commits/makefun-tiny-spreadsheet/reward.svg)
